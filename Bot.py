@@ -20,7 +20,6 @@ logger = logging.getLogger(__name__)
 # Bot va dispatcher - Yangi usul                                            bot = Bot(
     token=BOT_TOKEN,
     default=DefaultBotProperties(parse_mode="HTML")
-)
 dp = Dispatcher()
 
 # Ma'lumotlar bazasini yaratish
